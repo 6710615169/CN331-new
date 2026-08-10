@@ -1,5 +1,5 @@
-def bark()
+def dog()
     print("Woof!")
 
-def meow()
+def cat()
     print("Nya!")
